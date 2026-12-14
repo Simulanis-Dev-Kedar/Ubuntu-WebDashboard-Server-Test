@@ -3,7 +3,7 @@ name: mcte-webdashboard-test
 hosts:
   - name: webdashboard
     base_box:
-      image: Ubuntu-WebDashboard-Server-v1.2
+      image: Ubuntu-WebDashboard-Server-v1.3
       mgmt_user: ubuntu
     flavor: mcte.database
 
